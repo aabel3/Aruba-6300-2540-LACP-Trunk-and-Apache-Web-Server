@@ -6,7 +6,7 @@ A hands-on networking lab that links an **Aruba 6300 (AOS-CX)** and an **Aruba 2
 ![Web](https://img.shields.io/badge/Web-Apache-D22128)
 ![Protocols](https://img.shields.io/badge/Protocols-VLAN%20%7C%20LACP%20%7C%20DHCP%20%7C%20SSH-blue)
 
-**Last updated:** November 2026
+**Last updated:** November 10 2026
 
 ---
 
